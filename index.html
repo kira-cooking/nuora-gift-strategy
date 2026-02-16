@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nuora — Gift Strategy</title>
+<title>Nuora — Gift Program</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -17,20 +17,17 @@
   .container {
     max-width: 720px;
     margin: 0 auto;
-  }
-  .page {
     background: #fff;
     border-radius: 12px;
     box-shadow: 0 4px 24px rgba(0,0,0,0.06);
     overflow: hidden;
-    margin-bottom: 32px;
   }
   .header {
     background: linear-gradient(135deg, #2d2926 0%, #4a3f3a 100%);
     color: #fff;
     padding: 40px 48px;
   }
-  .header h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+  .header h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
   .header p { font-size: 14px; color: #c4b5a8; }
   .content { padding: 40px 48px; }
   h2 {
@@ -46,37 +43,6 @@
   }
   h2:first-of-type { margin-top: 0; }
   p { font-size: 14px; color: #333; margin-bottom: 12px; }
-  .month-card {
-    background: #faf7f4;
-    border: 1px solid #f0e8df;
-    border-radius: 8px;
-    padding: 20px 24px;
-    margin-bottom: 12px;
-  }
-  .month-card .month-label {
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    color: #c4a882;
-    margin-bottom: 4px;
-  }
-  .month-card .month-title {
-    font-size: 16px;
-    font-weight: 600;
-    color: #2d2926;
-    margin-bottom: 6px;
-  }
-  .month-card .month-what {
-    font-size: 13px;
-    color: #555;
-    margin-bottom: 8px;
-  }
-  .month-card .month-why {
-    font-size: 13px;
-    color: #8a7a6a;
-    font-style: italic;
-  }
   .highlight {
     background: #2d2926;
     color: #e8ddd2;
@@ -97,31 +63,6 @@
   .card-title { font-weight: 600; font-size: 15px; color: #2d2926; margin-bottom: 4px; }
   .card-sub { font-size: 12px; color: #8a7a6a; margin-bottom: 6px; }
   .card p { font-size: 13px; margin-bottom: 4px; }
-  .stat-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    margin: 16px 0;
-  }
-  .stat-box {
-    background: #faf7f4;
-    border: 1px solid #f0e8df;
-    border-radius: 8px;
-    padding: 16px 20px;
-    text-align: center;
-  }
-  .stat-box .stat-number {
-    font-size: 24px;
-    font-weight: 700;
-    color: #2d2926;
-  }
-  .stat-box .stat-label {
-    font-size: 11px;
-    color: #8a7a6a;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-top: 4px;
-  }
   .footer {
     background: #faf7f4;
     padding: 28px 48px;
@@ -129,209 +70,46 @@
     font-size: 13px;
     color: #8a7a6a;
   }
-  .section-label {
-    display: inline-block;
-    background: #2d2926;
-    color: #fff;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    padding: 6px 14px;
-    border-radius: 4px;
-    margin-bottom: 16px;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 13px;
-    margin: 12px 0;
-  }
-  table th {
-    text-align: left;
-    font-weight: 600;
-    color: #8a7a6a;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    padding: 8px 12px;
-    border-bottom: 2px solid #e8ddd2;
-  }
-  table td {
-    padding: 10px 12px;
-    border-bottom: 1px solid #f0e8df;
-    color: #333;
-  }
-  table tr:last-child td { border-bottom: none; }
   @media (max-width: 600px) {
     .header, .content, .footer { padding: 28px 24px; }
-    .stat-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
 <div class="container">
 
-<!-- ==================== PAGE 1: GIFT STRATEGY ==================== -->
-<div class="page">
   <div class="header">
-    <h1>Nuora Gift Strategy</h1>
-    <p>Subscription gift program — what we're doing and why</p>
-  </div>
-
-  <div class="content">
-
-    <h2>The Idea</h2>
-    <p>We're adding physical gifts to our subscription. New subscribers get a premium welcome kit in month 1. Then smaller gifts in months 2, 3, 4, 5, and 6. Every gift has a purpose — retention, cross-sell, or brand love.</p>
-    <p>Subscription price moves from $34.99 to <strong>$44.99/month</strong>. The price increase funds the entire program. Margins stay the same.</p>
-
-    <div class="stat-grid">
-      <div class="stat-box">
-        <div class="stat-number">$44.99</div>
-        <div class="stat-label">New sub price</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-number">74.8%</div>
-        <div class="stat-label">Margin (same as now)</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-number">$11.55</div>
-        <div class="stat-label">Total gift cost / 6 months</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-number">+$5.4M</div>
-        <div class="stat-label">Est. annual added value</div>
-      </div>
-    </div>
-
-    <h2>Month by Month</h2>
-
-    <div class="month-card">
-      <div class="month-label">Month 1</div>
-      <div class="month-title">Welcome Kit</div>
-      <div class="month-what"><strong>Two-tier box.</strong> Top layer: envelope with welcome card + roadmap card. Bottom layer: gummies + frosted glass jar + branded shower loofah + confetti.</div>
-      <div class="month-why">She expected a poly bag. She gets a membership experience. The jar lives on her counter (daily brand visibility). The loofah lives in her shower (second daily touchpoint). Massive wow because expectations were zero.</div>
-    </div>
-
-    <div class="month-card">
-      <div class="month-label">Month 2</div>
-      <div class="month-title">Brand Magazine</div>
-      <div class="month-what">Small booklet (4-8 pages) in a branded mailer with her gummies. Content: what's happening in her body at week 5-8, real customer stories, the science behind our product.</div>
-      <div class="month-why">Month 2 is the doubt window. She's 4-6 weeks in and thinking "is this even working?" The magazine answers that question. Keeps her believing through the hardest part. Same magazine for every subscriber — create once, print forever.</div>
-    </div>
-
-    <div class="month-card">
-      <div class="month-label">Month 3</div>
-      <div class="month-title">Whole Body Deodorant (small size)</div>
-      <div class="month-what">Travel/mini size of our whole body deodorant, tucked into her mailer with gummies. She doesn't know it's coming.</div>
-      <div class="month-why">This is THE critical month. 67% of subscribers are already gone by month 3. The surprise gift triggers reciprocity right when she's deciding whether to stay. And if she likes the deodorant, she adds it to her subscription = cross-sell.</div>
-    </div>
-
-    <div class="month-card">
-      <div class="month-label">Month 4</div>
-      <div class="month-title">Sticker Pack</div>
-      <div class="month-what">3 beautiful branded stickers in a clear sleeve, in her mailer with gummies.</div>
-      <div class="month-why">Small, fun, costs almost nothing. She puts them on her water bottle, laptop, phone case. Free brand visibility everywhere she goes. Keeps the experience feeling alive — her box always has something extra.</div>
-    </div>
-
-    <div class="month-card">
-      <div class="month-label">Month 5</div>
-      <div class="month-title">Limited Edition Sticker</div>
-      <div class="month-what">1 special sticker design, different from month 4. In her mailer with gummies.</div>
-      <div class="month-why">Creates collectibility. "This one is different." She's a 5-month subscriber now — she's loyal. The sticker is a small nod that says "you're still here, we see you."</div>
-    </div>
-
-    <div class="month-card">
-      <div class="month-label">Month 6</div>
-      <div class="month-title">Sleep Mask + Anniversary Card</div>
-      <div class="month-what">Premium branded sleep mask (Nodpod-level quality) + a personal anniversary card from Kira. In her mailer with gummies.</div>
-      <div class="month-why">She's been here 6 months. She deserves a real gift. The sleep mask becomes her third daily Nuora touchpoint: jar in the morning, loofah in the shower, mask at night. The card from Kira makes it personal.</div>
-    </div>
-
-    <h2>The Roadmap Card</h2>
-    <p>Included in the month 1 welcome kit. Shows her what's coming without spoiling the surprises:</p>
-    <div class="card">
-      <p><strong>Month 1:</strong> Your welcome kit ✓</p>
-      <p><strong>Month 2:</strong> Something to read</p>
-      <p><strong>Month 3:</strong> A surprise from us</p>
-      <p><strong>Month 4:</strong> A little extra</p>
-      <p><strong>Month 5:</strong> Something special</p>
-      <p><strong>Month 6:</strong> A gift for staying</p>
-    </div>
-    <p>This creates anticipation. She stays through month 2 because she wants to see what month 3 is. The roadmap card is an anti-churn weapon.</p>
-
-    <h2>The Numbers</h2>
-
-    <table>
-      <tr><th>Metric</th><th>Current</th><th>New (conservative)</th></tr>
-      <tr><td>Subscription price</td><td>$34.99</td><td>$44.99</td></tr>
-      <tr><td>6-month LTV per subscriber</td><td>$89.58</td><td>$135.42 (+51%)</td></tr>
-      <tr><td>Profit per subscriber</td><td>$30.50</td><td>$67.55 (+121%)</td></tr>
-      <tr><td>Month 2 retention</td><td>62%</td><td>70%</td></tr>
-      <tr><td>Month 3 retention</td><td>33%</td><td>45%</td></tr>
-      <tr><td>Month 6 survivors per 1,000</td><td>160</td><td>230</td></tr>
-    </table>
-
-    <h2>Packaging</h2>
-    <table>
-      <tr><th>Month</th><th>Packaging type</th></tr>
-      <tr><td>1</td><td>Premium two-tier box (for the welcome kit)</td></tr>
-      <tr><td>2–6</td><td>Custom branded mailer (lighter, cheaper, still beautiful)</td></tr>
-    </table>
-
-    <h2>Unboxing Experience — Month 1</h2>
-    <div class="highlight">
-      <strong>Step 1:</strong> She sees a premium branded box. Not a poly bag. Already different.<br><br>
-      <strong>Step 2:</strong> Opens the top. Sees an envelope with "open me." She opens it — welcome card from Kira + roadmap card showing 6 months of gifts.<br><br>
-      <strong>Step 3:</strong> Lifts the divider. Sees the second layer: her gummies, a beautiful frosted glass jar, a branded shower loofah, all sitting in brand-colored confetti.<br><br>
-      <strong>Step 4:</strong> She pours her gummies into the jar. Puts it on her counter. Hangs the loofah in her shower. Takes a photo. Posts it.
-    </div>
-
-  </div>
-
-  <div class="footer">
-    <strong>Nuora</strong> — mynuora.com<br>
-    Starting with 5,000 welcome kits to test. Full rollout after pilot.
-  </div>
-</div>
-
-<!-- ==================== PAGE 2: SUPPLIER BRIEF ==================== -->
-<div class="page">
-  <div class="header">
-    <h1>Supplier Brief</h1>
-    <p>What we need you to produce</p>
+    <h1>Nuora — Gift Program</h1>
+    <p>What we need for our subscription gift boxes</p>
   </div>
 
   <div class="content">
 
     <h2>What We're Doing</h2>
-    <p>We're adding gifts to our monthly subscription boxes. New subscribers get a welcome kit in month 1. Then smaller gifts with their orders in months 2–6.</p>
-    <p>We want to start with <strong>5,000 units</strong> to test.</p>
+    <p>Adding gifts to our monthly subscription boxes. New subscribers get a welcome kit in month 1. Then smaller gifts with their orders in months 2–6.</p>
+    <p>Starting with <strong>5,000 units</strong> to test.</p>
 
     <h2>Month 1 — Welcome Kit</h2>
 
     <div class="highlight">
       <strong>Two-tier box.</strong><br><br>
       Customer opens the top &rarr; sees an envelope. She opens it, reads two cards (welcome card + roadmap card).<br><br>
-      Then she lifts a divider &rarr; finds the second layer: her gummies, a frosted glass jar, a shower loofah, and confetti.<br><br>
-      That's the "wow" moment.
+      Then she lifts a divider &rarr; second layer: her gummies, a frosted glass jar, a shower loofah, and confetti.
     </div>
-
-    <p>Everything inside the box:</p>
 
     <div class="card">
       <div class="card-title">Two-Tier Box</div>
-      <p>Needs to fit everything listed below. We'll send designs.</p>
+      <p>Needs to fit everything below. We'll send designs.</p>
     </div>
 
     <div class="card">
       <div class="card-title">Envelope + 2 Cards</div>
-      <p>Sits in the top tier. Envelope with "open me" detail. Inside: a welcome card and a roadmap card. We'll send designs.</p>
+      <p>Top tier. Envelope with "open me" detail. Inside: welcome card + roadmap card. We'll send designs.</p>
     </div>
 
     <div class="card">
       <div class="card-title">Gummies</div>
-      <p>Our product pouches — go in the bottom tier with the gifts.</p>
+      <p>Our product pouches — bottom tier with the gifts.</p>
     </div>
 
     <div class="card">
@@ -346,12 +124,12 @@
 
     <div class="card">
       <div class="card-title">Confetti / Crinkle Paper + Tissue + Sticker Seal</div>
-      <p>Brand colors. Confetti fills the bottom tier. Tissue + sticker seal on top.</p>
+      <p>Brand colors. Confetti fills bottom tier.</p>
     </div>
 
-    <h2>Months 2 to 6 — Monthly Gifts</h2>
+    <h2>Months 2–6</h2>
 
-    <p>Each month, the customer gets her gummies in a custom branded mailer. Some months include a small gift. We'll send designs for the mailer.</p>
+    <p>Each month she gets gummies in a custom branded mailer. Some months include a gift. We'll send designs for the mailer.</p>
 
     <div class="card">
       <div class="card-title">Custom Mailer Box</div>
@@ -419,7 +197,6 @@
     We'll send all designs, Pantone colors, and files once we confirm together.<br>
     <strong>Nuora</strong> &mdash; mynuora.com
   </div>
-</div>
 
 </div>
 </body>
