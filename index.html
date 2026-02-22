@@ -63,6 +63,52 @@
   .card-title { font-weight: 600; font-size: 15px; color: #2d2926; margin-bottom: 4px; }
   .card-sub { font-size: 12px; color: #8a7a6a; margin-bottom: 6px; }
   .card p { font-size: 13px; margin-bottom: 4px; }
+  .vision {
+    background: #f9f6f2;
+    border-left: 3px solid #c4a882;
+    border-radius: 0 8px 8px 0;
+    padding: 20px 24px;
+    margin: 12px 0 20px 0;
+    font-size: 13px;
+    color: #4a3f3a;
+    line-height: 1.8;
+  }
+  .vision strong { color: #2d2926; }
+  .roadmap {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 20px 0;
+  }
+  .roadmap-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #faf7f4;
+    border: 1px solid #f0e8df;
+    border-radius: 8px;
+    padding: 16px 20px;
+  }
+  .roadmap-month {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #c4a882;
+    min-width: 32px;
+  }
+  .roadmap-gift { font-size: 14px; font-weight: 500; color: #2d2926; }
+  .roadmap-type {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-left: auto;
+  }
+  .type-product { background: #2d2926; color: #e8ddd2; }
+  .type-education { background: #c4a882; color: #fff; }
   .footer {
     background: #faf7f4;
     padding: 28px 48px;
@@ -72,6 +118,8 @@
   }
   @media (max-width: 600px) {
     .header, .content, .footer { padding: 28px 24px; }
+    .roadmap-item { flex-wrap: wrap; gap: 8px; }
+    .roadmap-type { margin-left: 0; }
   }
 </style>
 </head>
@@ -80,21 +128,60 @@
 
   <div class="header">
     <h1>Nuora — Gift Program</h1>
-    <p>What we need for our subscription gift boxes</p>
+    <p>Updated gift strategy for subscription boxes &mdash; Feb 2026</p>
   </div>
 
   <div class="content">
 
     <h2>What We're Doing</h2>
-    <p>Adding gifts to our monthly subscription boxes. New subscribers get a welcome kit in month 1. Then smaller gifts with their orders in months 2–6.</p>
-    <p>Starting with <strong>5,000 units</strong> to test.</p>
+    <p>Adding gifts to our monthly subscription boxes. New subscribers get a welcome kit in month 1. Then a gift every month through month 6 — a mix of intimate care products and educational content.</p>
+    <p>Starting with <strong>2,000 units</strong> to test.</p>
+
+    <h2>6-Month Gift Roadmap</h2>
+
+    <div class="roadmap">
+      <div class="roadmap-item">
+        <span class="roadmap-month">M1</span>
+        <span class="roadmap-gift">Frosted Glass Ritual Jar</span>
+        <span class="roadmap-type type-product">Product</span>
+      </div>
+      <div class="roadmap-item">
+        <span class="roadmap-month">M2</span>
+        <span class="roadmap-gift">Intimate Wipes (10-pack)</span>
+        <span class="roadmap-type type-product">Product</span>
+      </div>
+      <div class="roadmap-item">
+        <span class="roadmap-month">M3</span>
+        <span class="roadmap-gift">Intimate Wash (travel size)</span>
+        <span class="roadmap-type type-product">Product</span>
+      </div>
+      <div class="roadmap-item">
+        <span class="roadmap-month">M4</span>
+        <span class="roadmap-gift">Nuora Magazine</span>
+        <span class="roadmap-type type-education">Education</span>
+      </div>
+      <div class="roadmap-item">
+        <span class="roadmap-month">M5</span>
+        <span class="roadmap-gift">Feminine Health Recipe Cards</span>
+        <span class="roadmap-type type-education">Education</span>
+      </div>
+      <div class="roadmap-item">
+        <span class="roadmap-month">M6</span>
+        <span class="roadmap-gift">Whole Body Deodorant</span>
+        <span class="roadmap-type type-product">Product</span>
+      </div>
+    </div>
+
+    <div class="vision">
+      <strong>Strategy:</strong> Months 1–3 are product gifts — this is where most subscribers drop off, so we hit them with real intimate care products that create "wow." By month 4, they're committed — educational content deepens the relationship. Month 6 is the biggest gift as a loyalty reward.
+    </div>
 
     <h2>Month 1 — Welcome Kit</h2>
 
     <div class="highlight">
       <strong>Two-tier box.</strong><br><br>
-      Customer opens the top &rarr; sees an envelope. She opens it, reads two cards (welcome card + roadmap card).<br><br>
-      Then she lifts a divider &rarr; second layer: her gummies, a frosted glass jar, a shower loofah, and confetti.
+      Customer opens the top &rarr; sees an envelope. She opens it, reads two cards (welcome card + roadmap card showing the 6-month gift journey).<br><br>
+      Then she lifts a divider &rarr; second layer: her gummies and a frosted glass ritual jar.
     </div>
 
     <div class="card">
@@ -104,79 +191,114 @@
 
     <div class="card">
       <div class="card-title">Envelope + 2 Cards</div>
-      <p>Top tier. Envelope with "open me" detail. Inside: welcome card + roadmap card. We'll send designs.</p>
+      <p>Top tier. Envelope with "open me" detail. Inside: welcome card + roadmap card showing gifts at months 1–6 (without revealing what they are). We'll send designs.</p>
     </div>
 
     <div class="card">
       <div class="card-title">Gummies</div>
-      <p>Our product pouches — bottom tier with the gifts.</p>
+      <p>Our product pouches — bottom tier with the jar.</p>
     </div>
 
     <div class="card">
-      <div class="card-title">Frosted Glass Jar</div>
-      <p>Frosted glass, bamboo lid, airtight. 250ml. Logo on body. Food-safe.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Shower Loofah</div>
-      <p>Body scrubber. Custom color. Branded tag on cord. Must feel soft and premium.</p>
+      <div class="card-title">Frosted Glass Ritual Jar</div>
+      <p>Frosted glass, bamboo lid, airtight. 250ml. Logo on body. Food-safe. She stores her daily gummies in this — it becomes part of her morning ritual.</p>
     </div>
 
     <div class="card">
       <div class="card-title">Confetti / Crinkle Paper + Tissue + Sticker Seal</div>
-      <p>Brand colors. Confetti fills bottom tier.</p>
+      <p>Brand colors. Fills bottom tier around the jar and gummies.</p>
     </div>
 
-    <h2>Months 2–6</h2>
-
-    <p>Each month she gets gummies in a custom branded mailer. Some months include a gift. We'll send designs for the mailer.</p>
+    <h2>Month 2 — Intimate Wipes</h2>
 
     <div class="card">
-      <div class="card-title">Custom Mailer Box</div>
-      <div class="card-sub">Every month</div>
-      <p>Branded mailer for monthly orders. We'll send designs.</p>
+      <div class="card-title">Nuora Intimate Wipes (10-pack)</div>
+      <div class="card-sub">Individually wrapped or single resealable pack</div>
+      <p>Gentle, pH-balanced intimate wipes. Fragrance-free or lightly scented. Suitable for sensitive skin. Nuora branding on packaging.</p>
+      <p>Goes in the monthly branded mailer with her gummies.</p>
+    </div>
+
+    <div class="vision">
+      <strong>Why month 2:</strong> This is her first renewal. She's deciding if she made the right choice. Opening the box and finding intimate wipes — something she actually uses and that's clearly made for her — reinforces "this brand gets me."
+    </div>
+
+    <h2>Month 3 — Intimate Wash</h2>
+
+    <div class="card">
+      <div class="card-title">Nuora Intimate Wash (travel size)</div>
+      <div class="card-sub">50–100ml bottle</div>
+      <p>Gentle feminine wash. pH-balanced for intimate use. Travel-size bottle with Nuora branding. Pump or flip-cap.</p>
+      <p>Goes in the monthly branded mailer with her gummies.</p>
+    </div>
+
+    <div class="vision">
+      <strong>Why month 3:</strong> This is the biggest churn cliff — most subscribers who leave do it here. The wash is a higher-value product gift at the exact moment she's most likely to cancel. It's also the second intimate care product, building a routine.
+    </div>
+
+    <h2>Month 4 — Nuora Magazine</h2>
+
+    <div class="card">
+      <div class="card-title">Nuora Magazine</div>
+      <div class="card-sub">16–20 pages, A5 size, premium paper</div>
+      <p>Glossy or matte soft-touch cover. Full color throughout. Same content for all copies — we'll send a print-ready PDF.</p>
+      <p>Goes in the monthly branded mailer with her gummies.</p>
+    </div>
+
+    <div class="vision">
+      <strong>What's inside the magazine:</strong><br><br>
+      <strong>Founder's letter</strong> — Kira's personal story. Why she started Nuora. What she went through. Vulnerable, real. First time the brand talks to the customer as a person.<br><br>
+      <strong>"You're not alone"</strong> — Real statistics. 75% of women experience yeast infections. 29% deal with BV. Normalizes the experience.<br><br>
+      <strong>Customer stories</strong> — 2–3 real women sharing their feminine health journeys. The reader sees herself in these stories.<br><br>
+      <strong>The science, simplified</strong> — What the vaginal microbiome is. How the gummies work. What to expect at months 4–6. Genuinely educational, not a sales pitch.<br><br>
+      <strong>Expert Q&amp;A</strong> — A gynecologist answering the questions women are too embarrassed to ask. Real answers about discharge, recurring infections, post-sex care.<br><br>
+      <strong>Daily rituals</strong> — Morning and evening intimate care routines. Ties directly to the wipes (M2) and wash (M3) she already received.<br><br>
+      <strong>Why it matters:</strong> By month 4, she doesn't need another product — she needs to feel connected to the brand. The magazine turns a transactional subscription into a relationship. It positions Nuora as an authority, not just a product company.
+    </div>
+
+    <h2>Month 5 — Feminine Health Recipe Cards</h2>
+
+    <div class="card">
+      <div class="card-title">Recipe Card Set (5–7 cards)</div>
+      <div class="card-sub">Thick cardstock, full color both sides, in branded envelope</div>
+      <p>Standard recipe card size or slightly larger. Beautiful food photography on front, recipe + health explanation on back. Comes in a small Nuora-branded envelope or tied with ribbon.</p>
+      <p>Goes in the monthly branded mailer with her gummies.</p>
+    </div>
+
+    <div class="vision">
+      <strong>What's on the cards:</strong><br><br>
+      Every card has a recipe + one line explaining WHY this food supports feminine health. The connection must be specific, not vague.<br><br>
+      <strong>Probiotic smoothie</strong> — yogurt, kefir, berries. <em>"Live cultures directly support the same lactobacillus bacteria your gummies are building."</em><br><br>
+      <strong>Anti-inflammatory golden latte</strong> — turmeric, ginger, coconut milk. <em>"Chronic inflammation drives BV, yeast, and irritation. Turmeric is one of the strongest natural anti-inflammatories."</em><br><br>
+      <strong>Gut-flora bowl</strong> — kimchi, sauerkraut, greens. <em>"Your gut microbiome and vaginal microbiome are directly connected. Fermented foods feed both."</em><br><br>
+      <strong>Low-sugar dessert</strong> — date energy balls, chia pudding. <em>"Sugar is the #1 food source for yeast. These satisfy the craving without feeding the problem."</em><br><br>
+      <strong>Hydration infusion</strong> — cucumber, cranberry, mint water. <em>"Dehydration directly affects vaginal moisture and makes infections harder to flush."</em><br><br>
+      <strong>Hormone-balancing dinner</strong> — salmon, sweet potato, broccoli. <em>"Omega-3s reduce inflammation. Cruciferous vegetables support estrogen metabolism."</em><br><br>
+      <strong>Why it matters:</strong> Every woman with feminine health issues has been told "diet affects your vaginal health" — but nobody tells her what to eat. These cards answer that. She puts them in her kitchen. She uses them weekly. The brand now lives in a new room of her house.
+    </div>
+
+    <h2>Month 6 — Whole Body Deodorant</h2>
+
+    <div class="card">
+      <div class="card-title">Nuora Whole Body Deodorant</div>
+      <div class="card-sub">Full-size product</div>
+      <p>Whole body deodorant — safe for intimate areas. Nuora branding. Full-size, not a sample or travel size. This is the biggest and best gift in the 6-month journey.</p>
+      <p>Goes in the monthly branded mailer with her gummies.</p>
+    </div>
+
+    <div class="vision">
+      <strong>Why month 6:</strong> This is the loyalty reward. She's been with Nuora for 6 months. She's received wipes, wash, a magazine, recipe cards — and now the biggest gift of all. A full-size product. It says: "Thank you for staying. You're one of us."
+    </div>
+
+    <h2>Every-Month Packaging</h2>
+
+    <div class="card">
+      <div class="card-title">Custom Branded Mailer Box</div>
+      <div class="card-sub">Months 2–6</div>
+      <p>Branded mailer for monthly orders. Holds gummies + that month's gift. We'll send designs.</p>
     </div>
 
     <div class="card">
-      <div class="card-title">Brand Magazine</div>
-      <div class="card-sub">Month 2</div>
-      <p>Small booklet, 4–8 pages. Same content for all copies. We'll send a print-ready file.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Whole Body Deodorant (small size)</div>
-      <div class="card-sub">Month 3</div>
-      <p>Travel/mini size of our whole body deodorant. Goes in the mailer with gummies.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Sticker Pack</div>
-      <div class="card-sub">Month 4</div>
-      <p>3 beautiful branded stickers in a clear sleeve.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Single Sticker</div>
-      <div class="card-sub">Month 5</div>
-      <p>1 branded sticker, limited edition design.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Sleep Mask</div>
-      <div class="card-sub">Month 6</div>
-      <p>Similar quality and style to Nodpod. Padded, custom color, small logo.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Anniversary Card</div>
-      <div class="card-sub">Month 6</div>
-      <p>Premium card. We'll send the design.</p>
-    </div>
-
-    <h2>Every-Month Extras</h2>
-
-    <div class="card">
-      <p><strong>Sticker seal</strong> — branded, used to seal every box/mailer</p>
+      <p><strong>Sticker seal</strong> — branded, seals every box/mailer</p>
       <p><strong>Tissue paper</strong> — brand color, with logo</p>
       <p><strong>Branded tape</strong></p>
     </div>
@@ -184,11 +306,12 @@
     <h2>What We Need From You</h2>
 
     <div class="card">
-      <p><strong>1.</strong> Can you produce all of these items?</p>
-      <p><strong>2.</strong> Cost per unit for each item at 5,000.</p>
-      <p><strong>3.</strong> What is the best way to ship this to the US so customers receive everything in perfect condition? Please recommend.</p>
-      <p><strong>4.</strong> Can you send samples first? Especially the two-tier box — we'd love 2–3 empty structural samples to test the feel.</p>
-      <p><strong>5.</strong> What do you need from us to get started?</p>
+      <p><strong>1.</strong> Can you produce all of the product items (glass jar, intimate wipes, intimate wash, whole body deodorant)?</p>
+      <p><strong>2.</strong> Cost per unit for each item at 2,000 units.</p>
+      <p><strong>3.</strong> For the magazine and recipe cards — can you handle print production, or should we use a separate print supplier?</p>
+      <p><strong>4.</strong> What is the best way to ship this to the US so customers receive everything in perfect condition? Please recommend.</p>
+      <p><strong>5.</strong> Can you send samples first? Especially the two-tier box and wipes — we'd love 2–3 samples to test quality and feel.</p>
+      <p><strong>6.</strong> What do you need from us to get started?</p>
     </div>
 
   </div>
